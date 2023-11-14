@@ -1,0 +1,2 @@
+
+El geovisor es una representación digital interactiva que muestra información detallada sobre la comuna 22 en Santiago de Cali. Utiliza capas temáticas diversas, desde información ambiental hasta datos administrativos, presentados de manera visual y dinámica. Este sistema digital permite explorar y comprender la información geoespacial de manera accesible y completa, ofreciendo una visión detallada de distintos aspectos de la comuna en un entorno visualmente atractivo y de fácil uso.
